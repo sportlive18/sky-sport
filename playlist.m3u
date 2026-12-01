@@ -1,13 +1,6 @@
 #EXTM3U
-# Updated : 2026-11-30 11:08:10 UTC
+# Updated : 2026-12-01 00:04:47 UTC
 # Source  : booble.com
-# Favs    : 1
-# Girl    : 2
-# Total   : 3
-
-#EXTINF:-1 tvg-id="Aashvi_malhotra" tvg-name="Aashvi_malhotra" tvg-logo="https://booble.com/avatar/Aashvi_malhotra.jpeg" group-title="⭐ Favorites",⭐ Aashvi_malhotra
-https://edge-hls.doppiocdn.media/ping.m3u8
-#EXTINF:-1 tvg-id="TopsyWilde" tvg-name="TopsyWilde" tvg-logo="https://booble.com/avatar/TopsyWilde.jpeg" group-title="👩 Girls",TopsyWilde
-https://edge-hls.doppiocdn.media/ping.m3u8
-#EXTINF:-1 tvg-id="amelyay" tvg-name="amelyay" tvg-logo="https://booble.com/avatar/amelyay.jpeg" group-title="👩 Girls",amelyay
-https://edge-hls.doppiocdn.media/ping.m3u8
+# Favs    : 0
+# Girl    : 0
+# Total   : 0
